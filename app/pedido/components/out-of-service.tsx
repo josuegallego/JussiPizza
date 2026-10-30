@@ -14,10 +14,13 @@ const CLOSED_WEEKDAY = 2 // martes
  * (los meses van de 0 a 11: 9 = octubre). Déjalo en null cuando haya servicio normal.
  */
 const SPECIAL_CLOSE = {
-  start: new Date(2026, 9, 16),
-  end: new Date(2026, 9, 16, 23, 59, 59),
-  message: "Este viernes no estamos atendiendo. Volvemos mañana sábado desde las 5:30 PM. ¡Gracias por tu comprensión!",
-} as { start: Date; end: Date; message: string } | null
+  start: new Date(2026, 9, 31),
+  end: new Date(2026, 9, 31, 23, 59, 59),
+  emoji: "🎃",
+  title: "Hoy no hay domicilios",
+  message:
+    "Por Halloween y la alta demanda, hoy solo atendemos en nuestros locales. ¡Te esperamos allá! Los domicilios vuelven mañana.",
+} as { start: Date; end: Date; message: string; emoji?: string; title?: string } | null
 
 const inSpecialClose = (d: Date) => !!SPECIAL_CLOSE && d >= SPECIAL_CLOSE.start && d <= SPECIAL_CLOSE.end
 
@@ -82,8 +85,8 @@ const content: Record<OutOfServiceReason, { emoji: string; title: string; messag
     message: "Los martes no tenemos servicio. ¡Te esperamos mañana desde las 5:30 PM!",
   },
   special: {
-    emoji: "🚧",
-    title: "Hoy no tenemos servicio",
+    emoji: SPECIAL_CLOSE?.emoji ?? "🚧",
+    title: SPECIAL_CLOSE?.title ?? "Hoy no tenemos servicio",
     message: SPECIAL_CLOSE?.message ?? "Por motivos de fuerza mayor no estamos atendiendo. ¡Gracias por tu comprensión!",
   },
 }
