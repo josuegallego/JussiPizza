@@ -88,7 +88,6 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
     { 
       name: "De la Casa", 
       type: "special",
-      soldOut: true,
       ingredients: "Queso, cebolla, cabano, salami, champiñones, jamón y pimentón"
     },
     { 
@@ -115,7 +114,6 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
     { 
       name: "Vegetariana", 
       type: "special",
-      soldOut: true,
       ingredients: "Queso, cebolla, champiñones, tomate, aceitunas, pimentón y ajo en polvo"
     },
     { 
@@ -131,7 +129,6 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
     { 
       name: "Napoly", 
       type: "special",
-      soldOut: true,
       ingredients: "Queso, cabano, carne boloñesa y champiñones"
     },
     { 

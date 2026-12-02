@@ -91,7 +91,6 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
         // Special flavors
         {
           name: "De la Casa",
-          soldOut: true,
           ingredients: "Queso, cebolla, cabano, salami, champiñones, jamón y pimentón",
           type: "special" as const,
         },
@@ -118,7 +117,6 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
         },
         {
           name: "Vegetariana",
-          soldOut: true,
           ingredients: "Queso, cebolla, champiñones, tomate, aceitunas, pimentón y ajo en polvo",
           type: "special" as const,
         },
@@ -134,7 +132,6 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
         },
         {
           name: "Napoly",
-          soldOut: true,
           ingredients: "Queso, cabano, carne boloñesa y champiñones",
           type: "special" as const,
         },
