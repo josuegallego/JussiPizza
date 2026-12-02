@@ -16,10 +16,10 @@ const CLOSED_WEEKDAY = 2 // martes
 const SPECIAL_CLOSE = {
   start: new Date(2026, 9, 31),
   end: new Date(2026, 9, 31, 23, 59, 59),
-  emoji: "🎃",
+  emoji: "📍",
   title: "Hoy no hay domicilios",
   message:
-    "Por Halloween y la alta demanda, hoy solo atendemos en nuestros locales. ¡Te esperamos allá! Los domicilios vuelven mañana.",
+    "Debido a la alta demanda, hoy atendemos únicamente en nuestros locales. ¡Te esperamos allá! Los domicilios vuelven mañana.",
 } as { start: Date; end: Date; message: string; emoji?: string; title?: string } | null
 
 const inSpecialClose = (d: Date) => !!SPECIAL_CLOSE && d >= SPECIAL_CLOSE.start && d <= SPECIAL_CLOSE.end

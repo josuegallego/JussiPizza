@@ -88,6 +88,7 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
     { 
       name: "De la Casa", 
       type: "special",
+      soldOut: true,
       ingredients: "Queso, cebolla, cabano, salami, champiñones, jamón y pimentón"
     },
     { 
@@ -108,11 +109,13 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
     { 
       name: "Pocha", 
       type: "special",
+      soldOut: true,
       ingredients: "Queso, pollo y champiñones"
     },
     { 
       name: "Vegetariana", 
       type: "special",
+      soldOut: true,
       ingredients: "Queso, cebolla, champiñones, tomate, aceitunas, pimentón y ajo en polvo"
     },
     { 
@@ -128,6 +131,7 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
     { 
       name: "Napoly", 
       type: "special",
+      soldOut: true,
       ingredients: "Queso, cabano, carne boloñesa y champiñones"
     },
     { 
@@ -163,6 +167,7 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
     { 
       name: "Picardía", 
       type: "special",
+      soldOut: true,
       ingredients: "Queso, salami, piña, carne boloñesa y pimienta limón"
     },
     { 
@@ -313,15 +318,16 @@ export function PizzaOrder({ onBack, onAddItem }: PizzaOrderProps) {
                     .filter((f) => f.type === group)
                     .map((flavor) => {
                       const selected = selectedFlavors.includes(flavor.name)
+                      const soldOut = "soldOut" in flavor && flavor.soldOut === true
                       return (
                         <OptionCard
                           key={flavor.name}
                           kind="check"
                           selected={selected}
-                          onSelect={() => handleFlavorChange(flavor.name, !selected)}
-                          title={flavor.name}
+                          onSelect={() => !soldOut && handleFlavorChange(flavor.name, !selected)}
+                          title={soldOut ? `${flavor.name} (AGOTADO)` : flavor.name}
                           description={flavor.ingredients}
-                          disabled={size === "Porción" && flavor.type === "special"}
+                          disabled={(size === "Porción" && flavor.type === "special") || soldOut}
                         />
                       )
                     })}

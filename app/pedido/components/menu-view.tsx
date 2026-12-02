@@ -91,6 +91,7 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
         // Special flavors
         {
           name: "De la Casa",
+          soldOut: true,
           ingredients: "Queso, cebolla, cabano, salami, champiñones, jamón y pimentón",
           type: "special" as const,
         },
@@ -111,11 +112,13 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
         },
         {
           name: "Pocha",
+          soldOut: true,
           ingredients: "Queso, pollo y champiñones",
           type: "special" as const,
         },
         {
           name: "Vegetariana",
+          soldOut: true,
           ingredients: "Queso, cebolla, champiñones, tomate, aceitunas, pimentón y ajo en polvo",
           type: "special" as const,
         },
@@ -131,6 +134,7 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
         },
         {
           name: "Napoly",
+          soldOut: true,
           ingredients: "Queso, cabano, carne boloñesa y champiñones",
           type: "special" as const,
         },
@@ -166,6 +170,7 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
         },
         {
           name: "Picardía",
+          soldOut: true,
           ingredients: "Queso, salami, piña, carne boloñesa y pimienta limón",
           type: "special" as const,
         },
@@ -408,7 +413,7 @@ export function MenuView({ onStartOrder, onBack }: MenuViewProps) {
                         <ul className={`grid sm:gap-x-8 ${items.length > 1 ? "sm:grid-cols-2" : ""} ${shared ? "" : "-mt-px"}`}>
                           {items.map((item) => (
                             <li key={item.name} className="border-t border-dashed border-jussi-brown/15 py-4">
-                              <h3 className="font-display text-lg font-extrabold leading-tight">{item.name}</h3>
+                              <h3 className="font-display text-lg font-extrabold leading-tight">{item.name}{"soldOut" in item && item.soldOut ? <span className="ml-2 rounded-full bg-jussi-red px-2 py-0.5 align-middle text-xs font-bold text-white">AGOTADO</span> : null}</h3>
                               <p className="mt-0.5 text-sm opacity-75">{item.ingredients}</p>
                               {!shared && <div className="[&>div]:mt-3">{chips(item)}</div>}
                             </li>
