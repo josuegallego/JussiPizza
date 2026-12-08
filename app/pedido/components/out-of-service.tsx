@@ -14,12 +14,12 @@ const CLOSED_WEEKDAY = 2 // martes
  * (los meses van de 0 a 11: 9 = octubre). Déjalo en null cuando haya servicio normal.
  */
 const SPECIAL_CLOSE = {
-  start: new Date(2026, 9, 31),
-  end: new Date(2026, 9, 31, 23, 59, 59),
-  emoji: "📍",
-  title: "Hoy no hay domicilios",
+  start: new Date(2026, 11, 7),
+  end: new Date(2026, 11, 7, 23, 59, 59),
+  emoji: "🕯️",
+  title: "Feliz Noche de Velitas",
   message:
-    "Debido a la alta demanda, hoy atendemos únicamente en nuestros locales. ¡Te esperamos allá! Los domicilios vuelven mañana.",
+    "Buenas noches, qué pena contigo. En el momento llegamos a nuestra máxima capacidad de pedidos, para la próxima con mucho gusto 🍕💔 Feliz noche 🕯️❤️ volvemos mañana.",
 } as { start: Date; end: Date; message: string; emoji?: string; title?: string } | null
 
 const inSpecialClose = (d: Date) => !!SPECIAL_CLOSE && d >= SPECIAL_CLOSE.start && d <= SPECIAL_CLOSE.end
