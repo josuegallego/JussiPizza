@@ -24,8 +24,8 @@ const SPECIAL_CLOSE = {
 
 const inSpecialClose = (d: Date) => !!SPECIAL_CLOSE && d >= SPECIAL_CLOSE.start && d <= SPECIAL_CLOSE.end
 
-/** Martes en que sí se trabaja (excepción puntual): martes 13 de octubre de 2026 */
-const isOpenTuesday = (d: Date) => d.getFullYear() === 2026 && d.getMonth() === 9 && d.getDate() === 13
+/** Martes en que sí se trabaja (excepción puntual): martes 8 de diciembre de 2026 */
+const isOpenTuesday = (d: Date) => d.getFullYear() === 2026 && d.getMonth() === 11 && d.getDate() === 8
 
 export type OutOfServiceReason = "special" | "tuesday" | "early" | "closed"
 
