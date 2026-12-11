@@ -32,6 +32,7 @@ export function Payment({ orderItems, deliveryInfo, totalPrice, deliveryCost, on
     "KOA",
     "HACIENDA EL PINO",
     "CONDADO DEL SUR",
+    "ARYA CONJUNTO RESIDENCIAL",
 
     // Todos los de Parque Natura
     "PINARES PARQUE NATURA",

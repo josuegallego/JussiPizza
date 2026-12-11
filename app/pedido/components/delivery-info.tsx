@@ -54,14 +54,14 @@ const neighborhoods = [
   { name: "SOLAR DE LAS GARZAS", price: 4000, type: "barrio" },
   { name: "SIMON BOLIVAR", price: 4000, type: "barrio" },
   { name: "SANTA ANA", price: 4000, type: "barrio" },
-  { name: "SOCORRO", price: 4000, type: "barrio" },
+  { name: "SOCORRO", price: 5000, type: "barrio" },
   { name: "RECANTO", price: 3000, type: "barrio" },
   { name: "VENTINO", price: 3000, type: "barrio" },
   { name: "VERONA", price: 4000, type: "barrio" },
   { name: "ARBOLEDA", price: 5000, type: "barrio" },
   { name: "SAN BENITO 1", price: 10000, type: "barrio" },
   { name: "SAN BENITO 2", price: 10000, type: "barrio" },
-  { name: "PARQUES DE CASTILLA", price: 4000, type: "barrio" },
+  { name: "PARQUES DE CASTILLA", price: 5000, type: "barrio" },
   { name: "PALO SANTO", price: 4000, type: "barrio" },
   { name: "BELALCAZAR II", price: 5000, type: "barrio" },
   { name: "AMIGOS 2000", price: 6000, type: "barrio" },
@@ -80,7 +80,7 @@ const neighborhoods = [
   { name: "PORTAL DE JAMUNDI", price: 5000, type: "barrio" },
   { name: "PORTAL DEL SAMAN", price: 4000, type: "barrio" },
   { name: "PORTAL DEL SAMAN 2", price: 6000, type: "barrio" },
-  { name: "LAS PALMAS", price: 6000, type: "barrio" },
+  { name: "LAS PALMAS", price: 7000, type: "barrio" },
   { name: "QUINTAS DE BOLIVAR", price: 5000, type: "barrio" },
   { name: "VILLA ESTELA", price: 5000, type: "barrio" },
   { name: "VILLA MAITE", price: 5000, type: "barrio" },
@@ -198,6 +198,7 @@ const residentialUnits = [
   { name: "SURCOS DE PANGOLA", price: 6000, type: "unidad" },
   { name: "HACIENDA EL PINO", price: 4000, type: "unidad" },
   { name: "PALMETUM PARK", price: 4000, type: "unidad" },
+  { name: "ARYA CONJUNTO RESIDENCIAL", price: 4000, type: "unidad" },
  
 ]
 // Opción especial para cuando no encuentran su opción
